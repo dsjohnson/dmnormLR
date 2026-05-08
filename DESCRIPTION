@@ -1,0 +1,15 @@
+Package: dmnormLR
+Title: Custom nimble distributions for multivariate normal models that are not full rank
+Version: 0.0.9001
+Date: May 8, 2026
+Authors@R: 
+    c(person(given = "Devin",
+             family = "Johnson",
+             role = c("aut", "cre"),
+             email = "devin.johnson@noaa.gov"))
+Description: Custom, non-full rank multivariate normal distributions for nimble. Used for penalized splines, etc. 
+License: CC0
+Encoding: UTF-8
+Depends: R (>= 4.1.0), nimble
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
