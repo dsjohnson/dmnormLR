@@ -6,7 +6,7 @@
 			BUGSdist = "dmnormLR(mean, Q, tau, rank)",
 			Rdist = "dmnormLR(mean, Q, tau, rank)",
 			discrete = FALSE,
-			types = c('value = double(0)',
+			types = c('value = double(1)',
 								'mean = double(1)',
 								'Q = double(2)',
 								'tau = double(0)',

@@ -1,7 +1,7 @@
 Package: dmnormLR
 Title: Custom nimble distributions for multivariate normal models that are not full rank
-Version: 0.0.9001
-Date: May 8, 2026
+Version: 0.0.9002
+Date: May 14, 2026
 Authors@R: 
     c(person(given = "Devin",
              family = "Johnson",
