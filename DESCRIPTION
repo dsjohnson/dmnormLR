@@ -1,7 +1,7 @@
 Package: dmnormLR
 Title: Custom nimble distributions for multivariate normal models that are not full rank
-Version: 0.0.9002
-Date: May 14, 2026
+Version: 0.0.9003
+Date: September 14, 2026
 Authors@R: 
     c(person(given = "Devin",
              family = "Johnson",
@@ -12,4 +12,4 @@ License: CC0
 Encoding: UTF-8
 Depends: R (>= 4.1.0), nimble
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.0.0
